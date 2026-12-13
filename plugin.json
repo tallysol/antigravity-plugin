@@ -1,0 +1,35 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "tallysol",
+  "displayName": "TallySol",
+  "version": "1.0.0",
+  "description": "Connect your TallySol POS, inventory, purchasing, customer receivables, and IVA reporting workspace to Antigravity, Cowork, Dot, and scheduled agents via OAuth 2.1. Includes live read tools, report catalog discovery, and human-confirmed action proposals.",
+  "author": {
+    "name": "TallySol",
+    "email": "soporte@tallysol.com",
+    "url": "https://tallysol.com"
+  },
+  "homepage": "https://tallysol.com/mcp",
+  "repository": "https://github.com/tallysol/antigravity-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "category": "Business",
+  "keywords": [
+    "tallysol",
+    "pos",
+    "erp",
+    "inventory",
+    "retail",
+    "wholesale",
+    "purchasing",
+    "accounting",
+    "argentina",
+    "arca",
+    "mcp"
+  ],
+  "suggestedPrompts": [
+    "Run my morning operations briefing across all branches and flag urgent low stock or cash issues.",
+    "Build a weekly restock plan grouped by supplier and draft purchase order proposals for my review.",
+    "Audit our gross margin, discount leakage, and slowest-selling SKUs over the last 30 days."
+  ]
+}

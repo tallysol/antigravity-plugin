@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 72 72" fill="none" role="img" aria-label="TallySol">
+  <defs>
+    <linearGradient id="tsBrand" x1="14" y1="10" x2="50" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5AA6FF" />
+      <stop offset="0.42" stop-color="#6366F1" />
+      <stop offset="1" stop-color="#A855F7" />
+    </linearGradient>
+  </defs>
+  <g transform="translate(0.1 3.1)">
+    <!-- T crown (ribbon banner) -->
+    <path d="M16 12.5 h33 q4.4 0 3.6 4.3 l-1 5.4 q-.7 3.5 -4.7 3.5 h-33 q-4.4 0 -3.6 -4.3 l1 -5.4 q.7 -3.5 4.7 -3.5 z" fill="url(#tsBrand)" />
+    <!-- T stem, sweeping down-left -->
+    <path d="M32 18.5 q6 0 4.7 6.2 l-4.4 21.5 q-1.2 6 -7.4 6 q-6 0 -4.7 -6.2 l4.4 -21.5 q1.2 -6 7.4 -6 z" fill="url(#tsBrand)" />
+    <!-- base sweep -->
+    <path d="M27 48.5 h24 q4.4 0 3.6 4.3 l-.2 1 q-.7 3.5 -4.7 3.5 h-24 q-4.4 0 -3.6 -4.3 l.2 -1 q.7 -3.5 4.7 -3.5 z" fill="url(#tsBrand)" opacity="0.92" />
+    <!-- ascending bar chart -->
+    <rect x="33.5" y="40.5" width="6" height="7.2" rx="2.2" fill="url(#tsBrand)" />
+    <rect x="41.6" y="35.5" width="6" height="12.2" rx="2.2" fill="url(#tsBrand)" />
+    <rect x="49.7" y="30" width="6" height="17.7" rx="2.2" fill="url(#tsBrand)" />
+    <!-- spark -->
+    <path d="M56 8.5 c.45 3 1.15 3.7 4.15 4.15 c-3 .45 -3.7 1.15 -4.15 4.15 c-.45 -3 -1.15 -3.7 -4.15 -4.15 c3 -.45 3.7 -1.15 4.15 -4.15 z" fill="url(#tsBrand)" />
+  </g>
+</svg>
